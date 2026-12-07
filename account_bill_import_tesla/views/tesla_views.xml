@@ -42,7 +42,7 @@
                         <field name="last_result"/>
                         <field name="public_key" groups="base.group_system" invisible="not public_key"/>
                     </group>
-                    <p class="text-muted">Every four hours the charging history is read from Tesla. Each billed charging session becomes a draft vendor bill with the invoice PDF of Tesla. The module only reads; it never sends a command to a vehicle and never posts a bill.</p>
+                    <p class="text-muted">Once a day the charging history is read from Tesla. Each billed charging session becomes a draft vendor bill with the invoice PDF of Tesla. The module only reads; it never sends a command to a vehicle and never posts a bill.</p>
                 </sheet>
             </form>
         </field>

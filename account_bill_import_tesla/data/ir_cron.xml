@@ -5,7 +5,7 @@
         <field name="model_id" ref="model_tesla_fleet_account"/>
         <field name="state">code</field>
         <field name="code">model._cron_sync()</field>
-        <field name="interval_number">4</field>
-        <field name="interval_type">hours</field>
+        <field name="interval_number">1</field>
+        <field name="interval_type">days</field>
     </record>
 </odoo>

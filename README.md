@@ -17,7 +17,7 @@ and the session number. Nothing is posted, paid or sent; an accountant checks an
 - **Own Tesla application:** you register your own application at developer.tesla.com; the module hosts the public
   key Tesla asks for, registers the application for your region and handles the sign-in of the account owner.
 - **No duplicates:** a session is imported once, identified by its Tesla session number.
-- **Every four hours** a scheduled action reads the new sessions; *Import Now* does it on request.
+- **Once a day** a scheduled action reads the new sessions; *Import Now* does it on request.
 
 ## Setup
 
