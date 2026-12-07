@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_tesla_fleet_account_form" model="ir.ui.view">
+        <field name="name">tesla.fleet.account.form</field>
+        <field name="model">tesla.fleet.account</field>
+        <field name="arch" type="xml">
+            <form>
+                <header>
+                    <button name="action_create_key" type="object" string="Create Key" groups="base.group_system"
+                            invisible="public_key"/>
+                    <button name="action_register" type="object" string="Register at Tesla" groups="base.group_system"
+                            invisible="not public_key or registered" class="btn-primary"/>
+                    <button name="action_authorize" type="object" string="Sign In at Tesla" groups="base.group_system"
+                            invisible="not registered" class="btn-primary"/>
+                    <button name="action_sync" type="object" string="Import Now" invisible="not authorized"/>
+                </header>
+                <sheet>
+                    <div class="oe_button_box" name="button_box">
+                        <button name="action_open_sessions" type="object" class="oe_stat_button" icon="fa-bolt">
+                            <field name="session_count" widget="statinfo" string="Sessions"/>
+                        </button>
+                    </div>
+                    <group>
+                        <group string="Account">
+                            <field name="name"/>
+                            <field name="company_id" groups="base.group_multi_company"/>
+                            <field name="partner_id"/>
+                            <field name="journal_id"/>
+                            <field name="active" widget="boolean_toggle"/>
+                        </group>
+                        <group string="Tesla Application" groups="base.group_system">
+                            <field name="domain"/>
+                            <field name="region_url"/>
+                            <field name="client_id" password="True"/>
+                            <field name="client_secret" password="True"/>
+                            <field name="registered"/>
+                            <field name="authorized"/>
+                        </group>
+                    </group>
+                    <group>
+                        <field name="last_sync"/>
+                        <field name="last_result"/>
+                        <field name="public_key" groups="base.group_system" invisible="not public_key"/>
+                    </group>
+                    <p class="text-muted">Every four hours the charging history is read from Tesla. Each billed charging session becomes a draft vendor bill with the invoice PDF of Tesla. The module only reads; it never sends a command to a vehicle and never posts a bill.</p>
+                </sheet>
+            </form>
+        </field>
+    </record>
+    <record id="view_tesla_fleet_account_list" model="ir.ui.view">
+        <field name="name">tesla.fleet.account.list</field>
+        <field name="model">tesla.fleet.account</field>
+        <field name="arch" type="xml">
+            <list>
+                <field name="name"/>
+                <field name="partner_id"/>
+                <field name="registered"/>
+                <field name="last_sync"/>
+                <field name="last_result"/>
+            </list>
+        </field>
+    </record>
+    <record id="view_tesla_charging_session_list" model="ir.ui.view">
+        <field name="name">tesla.charging.session.list</field>
+        <field name="model">tesla.charging.session</field>
+        <field name="arch" type="xml">
+            <list create="0">
+                <field name="date"/>
+                <field name="site"/>
+                <field name="vin"/>
+                <field name="session_ref" optional="hide"/>
+                <field name="currency_id" column_invisible="1"/>
+                <field name="amount"/>
+                <field name="move_id"/>
+                <field name="pdf_state"/>
+                <field name="note" optional="show"/>
+            </list>
+        </field>
+    </record>
+    <record id="view_tesla_charging_session_form" model="ir.ui.view">
+        <field name="name">tesla.charging.session.form</field>
+        <field name="model">tesla.charging.session</field>
+        <field name="arch" type="xml">
+            <form create="0" edit="0">
+                <sheet>
+                    <group>
+                        <group>
+                            <field name="account_id"/>
+                            <field name="date"/>
+                            <field name="site"/>
+                            <field name="vin"/>
+                        </group>
+                        <group>
+                            <field name="session_ref"/>
+                            <field name="currency_id" invisible="1"/>
+                            <field name="amount"/>
+                            <field name="move_id"/>
+                            <field name="pdf_state"/>
+                            <field name="note"/>
+                        </group>
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+    <record id="action_tesla_fleet_account" model="ir.actions.act_window">
+        <field name="name">Tesla Charging</field>
+        <field name="res_model">tesla.fleet.account</field>
+        <field name="view_mode">list,form</field>
+        <field name="path">tesla-charging</field>
+    </record>
+    <menuitem id="menu_tesla_fleet" name="Tesla Charging" parent="account.menu_finance_configuration"
+              action="action_tesla_fleet_account" groups="account.group_account_manager" sequence="61"/>
+</odoo>

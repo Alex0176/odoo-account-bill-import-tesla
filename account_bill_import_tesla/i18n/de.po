@@ -1,0 +1,426 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* account_bill_import_tesla
+#
+msgid ""
+msgstr ""
+"Language: de\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+#. module: account_bill_import_tesla
+#. odoo-python
+#: code:addons/account_bill_import_tesla/models/tesla_fleet.py:0
+msgid ""
+"%(new)s new charging sessions, %(bills)s draft bills, %(pdfs)s invoice PDFs."
+msgstr ""
+"%(new)s neue Ladevorgänge, %(bills)s Rechnungsentwürfe, %(pdfs)s Rechnungs-"
+"PDFs."
+
+#. module: account_bill_import_tesla
+#: model:ir.model.fields,field_description:account_bill_import_tesla.field_tesla_charging_session__account_id
+#: model_terms:ir.ui.view,arch_db:account_bill_import_tesla.view_tesla_fleet_account_form
+msgid "Account"
+msgstr "Konto"
+
+#. module: account_bill_import_tesla
+#: model:ir.model.fields,field_description:account_bill_import_tesla.field_tesla_fleet_account__active
+msgid "Active"
+msgstr "Aktiv"
+
+#. module: account_bill_import_tesla
+#: model:ir.model.fields,field_description:account_bill_import_tesla.field_tesla_charging_session__amount
+msgid "Amount"
+msgstr "Betrag"
+
+#. module: account_bill_import_tesla
+#: model:ir.model.fields.selection,name:account_bill_import_tesla.selection__tesla_charging_session__pdf_state__done
+msgid "Attached"
+msgstr "Angehängt"
+
+#. module: account_bill_import_tesla
+#: model:ir.model.fields,help:account_bill_import_tesla.field_tesla_fleet_account__region_url
+msgid ""
+"Base address of the Fleet API for the region of the Tesla account, e.g. "
+"https://fleet-api.prd.eu.vn.cloud.tesla.com for Europe or https://fleet-"
+"api.prd.na.vn.cloud.tesla.com for North America."
+msgstr ""
+"Basisadresse der Fleet API für die Region des Tesla-Kontos, z. B. "
+"https://fleet-api.prd.eu.vn.cloud.tesla.com für Europa oder https://fleet-"
+"api.prd.na.vn.cloud.tesla.com für Nordamerika."
+
+#. module: account_bill_import_tesla
+#: model:ir.model.fields,field_description:account_bill_import_tesla.field_tesla_charging_session__move_id
+msgid "Bill"
+msgstr "Rechnung"
+
+#. module: account_bill_import_tesla
+#: model:ir.model.fields.selection,name:account_bill_import_tesla.selection__tesla_charging_session__state__bill
+msgid "Bill Created"
+msgstr "Rechnung angelegt"
+
+#. module: account_bill_import_tesla
+#: model:ir.model.fields,field_description:account_bill_import_tesla.field_tesla_fleet_account__journal_id
+msgid "Bill Journal"
+msgstr "Rechnungsjournal"
+
+#. module: account_bill_import_tesla
+#. odoo-python
+#: code:addons/account_bill_import_tesla/models/tesla_fleet.py:0
+msgid "Charging Sessions"
+msgstr "Ladevorgänge"
+
+#. module: account_bill_import_tesla
+#: model:ir.model.fields,field_description:account_bill_import_tesla.field_tesla_charging_session__site
+msgid "Charging Site"
+msgstr "Ladestandort"
+
+#. module: account_bill_import_tesla
+#: model:ir.model.fields,field_description:account_bill_import_tesla.field_tesla_fleet_account__client_id
+msgid "Client ID"
+msgstr "Client-ID"
+
+#. module: account_bill_import_tesla
+#. odoo-python
+#: code:addons/account_bill_import_tesla/models/tesla_fleet.py:0
+msgid "Client ID or client secret is missing."
+msgstr "Client-ID oder Client-Secret fehlt."
+
+#. module: account_bill_import_tesla
+#: model:ir.model.fields,field_description:account_bill_import_tesla.field_tesla_fleet_account__client_secret
+msgid "Client Secret"
+msgstr "Client-Secret"
+
+#. module: account_bill_import_tesla
+#: model:ir.model.fields,field_description:account_bill_import_tesla.field_tesla_charging_session__company_id
+#: model:ir.model.fields,field_description:account_bill_import_tesla.field_tesla_fleet_account__company_id
+msgid "Company"
+msgstr "Unternehmen"
+
+#. module: account_bill_import_tesla
+#: model_terms:ir.ui.view,arch_db:account_bill_import_tesla.view_tesla_fleet_account_form
+msgid "Create Key"
+msgstr "Schlüssel erzeugen"
+
+#. module: account_bill_import_tesla
+#. odoo-python
+#: code:addons/account_bill_import_tesla/models/tesla_fleet.py:0
+msgid "Create the key first."
+msgstr "Erzeugen Sie zuerst den Schlüssel."
+
+#. module: account_bill_import_tesla
+#: model:ir.model.fields,field_description:account_bill_import_tesla.field_tesla_charging_session__create_uid
+#: model:ir.model.fields,field_description:account_bill_import_tesla.field_tesla_fleet_account__create_uid
+msgid "Created by"
+msgstr "Erstellt von"
+
+#. module: account_bill_import_tesla
+#: model:ir.model.fields,field_description:account_bill_import_tesla.field_tesla_charging_session__create_date
+#: model:ir.model.fields,field_description:account_bill_import_tesla.field_tesla_fleet_account__create_date
+msgid "Created on"
+msgstr "Erstellt am"
+
+#. module: account_bill_import_tesla
+#: model:ir.model.fields,field_description:account_bill_import_tesla.field_tesla_charging_session__currency_id
+msgid "Currency"
+msgstr "Währung"
+
+#. module: account_bill_import_tesla
+#: model:ir.model.fields,field_description:account_bill_import_tesla.field_tesla_charging_session__payload
+msgid "Data from Tesla"
+msgstr "Daten von Tesla"
+
+#. module: account_bill_import_tesla
+#: model:ir.model.fields,field_description:account_bill_import_tesla.field_tesla_charging_session__date
+msgid "Date"
+msgstr "Datum"
+
+#. module: account_bill_import_tesla
+#: model:ir.model.fields,field_description:account_bill_import_tesla.field_account_move__display_name
+#: model:ir.model.fields,field_description:account_bill_import_tesla.field_tesla_charging_session__display_name
+#: model:ir.model.fields,field_description:account_bill_import_tesla.field_tesla_fleet_account__display_name
+msgid "Display Name"
+msgstr "Anzeigename"
+
+#. module: account_bill_import_tesla
+#: model:ir.model.fields,field_description:account_bill_import_tesla.field_tesla_fleet_account__domain
+msgid "Domain"
+msgstr "Domain"
+
+#. module: account_bill_import_tesla
+#: model_terms:ir.ui.view,arch_db:account_bill_import_tesla.view_tesla_fleet_account_form
+msgid ""
+"Every four hours the charging history is read from Tesla. Each billed "
+"charging session becomes a draft vendor bill with the invoice PDF of Tesla. "
+"The module only reads; it never sends a command to a vehicle and never posts"
+" a bill."
+msgstr ""
+"Alle vier Stunden wird die Ladehistorie von Tesla gelesen. Jeder "
+"abgerechnete Ladevorgang wird ein Entwurf einer Eingangsrechnung mit dem "
+"Rechnungs-PDF von Tesla. Das Modul liest nur; es sendet nie einen Befehl an "
+"ein Fahrzeug und bucht nie eine Rechnung."
+
+#. module: account_bill_import_tesla
+#: model:ir.model.fields,field_description:account_bill_import_tesla.field_tesla_fleet_account__region_url
+msgid "Fleet API Region"
+msgstr "Fleet-API-Region"
+
+#. module: account_bill_import_tesla
+#: model:ir.model.fields,field_description:account_bill_import_tesla.field_account_move__id
+#: model:ir.model.fields,field_description:account_bill_import_tesla.field_tesla_charging_session__id
+#: model:ir.model.fields,field_description:account_bill_import_tesla.field_tesla_fleet_account__id
+msgid "ID"
+msgstr "ID"
+
+#. module: account_bill_import_tesla
+#: model_terms:ir.ui.view,arch_db:account_bill_import_tesla.view_tesla_fleet_account_form
+msgid "Import Now"
+msgstr "Jetzt einlesen"
+
+#. module: account_bill_import_tesla
+#: model:ir.model.fields,field_description:account_bill_import_tesla.field_tesla_charging_session__pdf_state
+msgid "Invoice PDF"
+msgstr "Rechnungs-PDF"
+
+#. module: account_bill_import_tesla
+#: model:ir.model,name:account_bill_import_tesla.model_account_move
+msgid "Journal Entry"
+msgstr "Buchungssatz"
+
+#. module: account_bill_import_tesla
+#: model:ir.model.fields,field_description:account_bill_import_tesla.field_tesla_fleet_account__last_sync
+msgid "Last Import"
+msgstr "Letzter Import"
+
+#. module: account_bill_import_tesla
+#: model:ir.model.fields,field_description:account_bill_import_tesla.field_tesla_charging_session__write_uid
+#: model:ir.model.fields,field_description:account_bill_import_tesla.field_tesla_fleet_account__write_uid
+msgid "Last Updated by"
+msgstr "Zuletzt aktualisiert von"
+
+#. module: account_bill_import_tesla
+#: model:ir.model.fields,field_description:account_bill_import_tesla.field_tesla_charging_session__write_date
+#: model:ir.model.fields,field_description:account_bill_import_tesla.field_tesla_fleet_account__write_date
+msgid "Last Updated on"
+msgstr "Zuletzt aktualisiert am"
+
+#. module: account_bill_import_tesla
+#: model:ir.model.fields,field_description:account_bill_import_tesla.field_tesla_fleet_account__name
+msgid "Name"
+msgstr "Name"
+
+#. module: account_bill_import_tesla
+#: model:ir.model.fields.selection,name:account_bill_import_tesla.selection__tesla_charging_session__state__new
+msgid "New"
+msgstr "Neu"
+
+#. module: account_bill_import_tesla
+#: model:ir.model.fields.selection,name:account_bill_import_tesla.selection__tesla_charging_session__pdf_state__missing
+msgid "Not Available"
+msgstr "Nicht verfügbar"
+
+#. module: account_bill_import_tesla
+#: model:ir.model.fields.selection,name:account_bill_import_tesla.selection__tesla_charging_session__pdf_state__none
+msgid "Not Fetched"
+msgstr "Nicht abgerufen"
+
+#. module: account_bill_import_tesla
+#: model:ir.model.fields,field_description:account_bill_import_tesla.field_tesla_charging_session__note
+msgid "Note"
+msgstr "Hinweis"
+
+#. module: account_bill_import_tesla
+#. odoo-python
+#: code:addons/account_bill_import_tesla/models/tesla_fleet.py:0
+msgid "Nothing was billed for this session."
+msgstr "Für diesen Ladevorgang wurde nichts berechnet."
+
+#. module: account_bill_import_tesla
+#: model:ir.model.fields,field_description:account_bill_import_tesla.field_tesla_fleet_account__oauth_state
+msgid "Oauth State"
+msgstr "OAuth-Status"
+
+#. module: account_bill_import_tesla
+#. odoo-python
+#: code:addons/account_bill_import_tesla/models/tesla_fleet.py:0
+msgid "Only administrators may set up the Tesla access."
+msgstr "Nur Administratoren dürfen den Tesla-Zugang einrichten."
+
+#. module: account_bill_import_tesla
+#: model:ir.model.fields,field_description:account_bill_import_tesla.field_tesla_fleet_account__private_key
+msgid "Private Key"
+msgstr "Privater Schlüssel"
+
+#. module: account_bill_import_tesla
+#: model:ir.model.fields,field_description:account_bill_import_tesla.field_tesla_fleet_account__public_key
+msgid "Public Key"
+msgstr "Öffentlicher Schlüssel"
+
+#. module: account_bill_import_tesla
+#: model:ir.model.fields,field_description:account_bill_import_tesla.field_tesla_fleet_account__refresh_token
+msgid "Refresh Token"
+msgstr "Refresh-Token"
+
+#. module: account_bill_import_tesla
+#: model_terms:ir.ui.view,arch_db:account_bill_import_tesla.view_tesla_fleet_account_form
+msgid "Register at Tesla"
+msgstr "Bei Tesla registrieren"
+
+#. module: account_bill_import_tesla
+#: model:ir.model.fields,field_description:account_bill_import_tesla.field_tesla_fleet_account__registered
+msgid "Registered at Tesla"
+msgstr "Bei Tesla registriert"
+
+#. module: account_bill_import_tesla
+#: model:ir.model.fields,field_description:account_bill_import_tesla.field_tesla_fleet_account__last_result
+msgid "Result of the Last Import"
+msgstr "Ergebnis des letzten Imports"
+
+#. module: account_bill_import_tesla
+#: model:ir.model.fields,field_description:account_bill_import_tesla.field_tesla_charging_session__session_ref
+msgid "Session"
+msgstr "Ladevorgang"
+
+#. module: account_bill_import_tesla
+#: model:ir.model.fields,field_description:account_bill_import_tesla.field_tesla_fleet_account__session_count
+msgid "Session Count"
+msgstr "Anzahl Ladevorgänge"
+
+#. module: account_bill_import_tesla
+#: model_terms:ir.ui.view,arch_db:account_bill_import_tesla.view_tesla_fleet_account_form
+msgid "Sessions"
+msgstr "Ladevorgänge"
+
+#. module: account_bill_import_tesla
+#: model_terms:ir.ui.view,arch_db:account_bill_import_tesla.view_tesla_fleet_account_form
+msgid "Sign In at Tesla"
+msgstr "Bei Tesla anmelden"
+
+#. module: account_bill_import_tesla
+#. odoo-python
+#: code:addons/account_bill_import_tesla/models/tesla_fleet.py:0
+msgid "Sign in at Tesla first."
+msgstr "Melden Sie sich zuerst bei Tesla an."
+
+#. module: account_bill_import_tesla
+#: model:ir.model.fields,field_description:account_bill_import_tesla.field_tesla_fleet_account__authorized
+msgid "Signed In"
+msgstr "Angemeldet"
+
+#. module: account_bill_import_tesla
+#: model:ir.model.fields.selection,name:account_bill_import_tesla.selection__tesla_charging_session__state__skipped
+msgid "Skipped"
+msgstr "Übersprungen"
+
+#. module: account_bill_import_tesla
+#: model:ir.model.fields,field_description:account_bill_import_tesla.field_tesla_charging_session__state
+msgid "State"
+msgstr "Status"
+
+#. module: account_bill_import_tesla
+#: model:ir.model,name:account_bill_import_tesla.model_tesla_fleet_account
+msgid "Tesla Account"
+msgstr "Tesla-Konto"
+
+#. module: account_bill_import_tesla
+#: model_terms:ir.ui.view,arch_db:account_bill_import_tesla.view_tesla_fleet_account_form
+msgid "Tesla Application"
+msgstr "Tesla-Anwendung"
+
+#. module: account_bill_import_tesla
+#. odoo-python
+#: code:addons/account_bill_import_tesla/models/tesla_fleet.py:0
+#: model:ir.actions.act_window,name:account_bill_import_tesla.action_tesla_fleet_account
+#: model:ir.ui.menu,name:account_bill_import_tesla.menu_tesla_fleet
+msgid "Tesla Charging"
+msgstr "Tesla-Laden"
+
+#. module: account_bill_import_tesla
+#: model:ir.model,name:account_bill_import_tesla.model_tesla_charging_session
+#: model:ir.model.fields,field_description:account_bill_import_tesla.field_account_bank_statement_line__tesla_session_id
+#: model:ir.model.fields,field_description:account_bill_import_tesla.field_account_move__tesla_session_id
+msgid "Tesla Charging Session"
+msgstr "Tesla-Ladevorgang"
+
+#. module: account_bill_import_tesla
+#. odoo-python
+#: code:addons/account_bill_import_tesla/models/tesla_fleet.py:0
+msgid "Tesla answered HTTP %(code)s on %(path)s: %(text)s"
+msgstr "Tesla antwortete mit HTTP %(code)s auf %(path)s: %(text)s"
+
+#. module: account_bill_import_tesla
+#. odoo-python
+#: code:addons/account_bill_import_tesla/models/tesla_fleet.py:0
+msgid "Tesla gave no refresh token; the scope offline_access is missing."
+msgstr ""
+"Tesla hat kein Refresh-Token geliefert; die Berechtigung offline_access "
+"fehlt."
+
+#. module: account_bill_import_tesla
+#. odoo-python
+#: code:addons/account_bill_import_tesla/models/tesla_fleet.py:0
+msgid "Tesla refused the registration (HTTP %(code)s): %(text)s"
+msgstr "Tesla hat die Registrierung abgelehnt (HTTP %(code)s): %(text)s"
+
+#. module: account_bill_import_tesla
+#. odoo-python
+#: code:addons/account_bill_import_tesla/models/tesla_fleet.py:0
+msgid "Tesla refused the sign-in (HTTP %(code)s). %(detail)s"
+msgstr "Tesla hat die Anmeldung abgelehnt (HTTP %(code)s). %(detail)s"
+
+#. module: account_bill_import_tesla
+#. odoo-python
+#: code:addons/account_bill_import_tesla/models/tesla_fleet.py:0
+msgid "Tesla returned no PDF."
+msgstr "Tesla hat kein PDF geliefert."
+
+#. module: account_bill_import_tesla
+#: model:ir.actions.server,name:account_bill_import_tesla.cron_tesla_sync_ir_actions_server
+msgid "Tesla: import charging sessions and invoices"
+msgstr "Tesla: Ladevorgänge und Rechnungen einlesen"
+
+#. module: account_bill_import_tesla
+#: model:ir.model.fields,help:account_bill_import_tesla.field_tesla_fleet_account__domain
+msgid ""
+"The public domain of this Odoo, as entered as allowed origin of the Tesla "
+"application (without https://). The public key is served there."
+msgstr ""
+"Die öffentliche Domain dieses Odoo, wie sie als zulässige Herkunft der "
+"Tesla-Anwendung eingetragen ist (ohne https://). Dort wird der öffentliche "
+"Schlüssel bereitgestellt."
+
+#. module: account_bill_import_tesla
+#. odoo-python
+#: code:addons/account_bill_import_tesla/models/tesla_fleet.py:0
+msgid "This account already has a key. Tesla knows it; do not replace it."
+msgstr ""
+"Dieses Konto hat bereits einen Schlüssel. Tesla kennt ihn; ersetzen Sie ihn "
+"nicht."
+
+#. module: account_bill_import_tesla
+#: model:ir.model.constraint,message:account_bill_import_tesla.constraint_tesla_charging_session_session_unique
+msgid "This charging session is already imported."
+msgstr "Dieser Ladevorgang ist bereits eingelesen."
+
+#. module: account_bill_import_tesla
+#. odoo-python
+#: code:addons/account_bill_import_tesla/models/tesla_fleet.py:0
+msgid "Total incl. taxes as one line - check the tax against the PDF."
+msgstr ""
+"Gesamtbetrag inkl. Steuern als eine Zeile – bitte die Steuer anhand des PDFs"
+" prüfen."
+
+#. module: account_bill_import_tesla
+#: model:ir.model.fields,field_description:account_bill_import_tesla.field_tesla_charging_session__vin
+msgid "VIN"
+msgstr "FIN"
+
+#. module: account_bill_import_tesla
+#: model:ir.model.fields,field_description:account_bill_import_tesla.field_tesla_fleet_account__partner_id
+msgid "Vendor"
+msgstr "Lieferant"
+
+#. module: account_bill_import_tesla
+#. odoo-python
+#: code:addons/account_bill_import_tesla/models/tesla_fleet.py:0
+msgid "account_id"
+msgstr "account_id"
