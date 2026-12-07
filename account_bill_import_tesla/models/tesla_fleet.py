@@ -200,7 +200,7 @@ class TeslaFleetAccount(models.Model):
         try:
             while True:
                 content = self._api(state, "/api/1/dx/charging/history", params={
-                    "pageNo": page, "pageSize": PAGE_SIZE, "sortBy": "chargeStartDateTime", "sortOrder": "ASC",
+                    "pageNo": page, "pageSize": PAGE_SIZE,
                     "startTime": start.strftime("%Y-%m-%dT%H:%M:%SZ"), "endTime": now.strftime("%Y-%m-%dT%H:%M:%SZ")})
                 data = ((content.get("response") or {}).get("data")) or content.get("data") or []
                 new |= Session._store(self, data)
